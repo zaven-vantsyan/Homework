@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+
+TIMEOUT=10
+BOT_TOKEN="9242130003:AAEeXs0nSKt2LvL3_-MFBGCrlAmCXgEnsQ8"
+CHAT_ID="8171396167"
+BACKUP_DIR="$HOME/backups"
+LOG_DIR="./logs"
